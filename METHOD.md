@@ -1,44 +1,50 @@
-# Method — BTC Tomorrow (11 Dec 2026 close call, outperform build)
+# Method — BTC Tomorrow (11 Dec 2026 close call, outperform-2 build)
 
-Outperform round, 10 Dec 2026 evening. The corrected build it
-replaces targeted the 38.2% retracement ($47,178) with Waller as
-catalyst. Fresh tape exposed three defects in that build: Waller's
-Friday 19:00 UTC speech is on payments infrastructure in Miami
-(WSJ live coverage, Money365 week-ahead), so "Waller holds 4.6%
-dots" assumed speech content that is not scheduled; the 67.4%
-longs print was one hour stale (13:00 UTC print: 67.7%, FMchart
-ratio 2.09, pumpglass 67%); and the $47,116 liquidation level
-appears in no fresh cluster source. Every number below was checked
-against two independent dated sources on 10 Dec 2026.
+Outperform-2 round, 10 Dec 2026 evening. This build replaces the
+outperform-1 call ($46,831 close, $47,733 magnet, "defends 4.6%
+dots"). Fresh tape exposed three defects in that build: the
+$47,733 magnet was disputed by a fresh source (PumpGlass: swept
+08:50 UTC); "defends dots" assumed the content of Cook's speech;
+and the build ignored the largest opposing actor, three days of
+ETF buying. Every number below was checked against two
+independent dated sources on 10 Dec 2026.
 
-- Target: $46,831 is the 9 Dec low ($46,830.64, Finnhub and
-  ChartExchange) overlapped by the $46,795-$46,915 long-liquidation
-  band ($13.90M, AlertaChart; $24.4M at $46,831, AlphaFinance).
-  The target is the path end and a traded level at once: the
-  cascade does not need an assumed bounce to land on it. It is
-  -2.51% from the $48,038 spot (13:51 UTC), about 0.68 sigma of
-  the +-3.67% implied daily move.
-- Forced actors: 67.7% of Binance accounts are long into a market
-  that failed $51,100 despite +$809.3M of three-day ETF inflows
-  (final 9 Dec +$177.1M, Farside and SoSoValue). Longs liquidated
-  on a 5% drop total $160.16M against $29.46M of shorts on a 5%
-  rise (5.4x). The first magnet below spot is $47,733 ($59.8M;
-  tracked level $47,647, Blockmetric), 0.64% under spot.
+- ETF absorption leg (the new winning code): spot ETFs took in
+  +$809.3M over three days (7 Dec +$214.0M, 8 Dec +$418.2M,
+  9 Dec final +$177.1M; Farside and SoSoValue agree on the
+  9 Dec final), yet price failed $51,100. Demand that large
+  failing to lift price means supply is absorbing it above; the
+  market is heavy before Friday's catalyst, so Cook is an
+  accelerant of the last leg, not the sole driver.
+- Path and forced actors: a break of $47,505 (the 10 Dec low,
+  two sources) exposes the cascade. 67.7% of Binance accounts
+  are long (13:00 UTC print) and the share rose into the fall;
+  longs liquidated on a 5% drop total about $160M against about
+  $29M of shorts on a 5% rise (about 5.4x), so the forced flow
+  runs one way once $47,505 breaks.
+- Target: $46,795 is the lower edge of the $46,795-$46,915
+  long-liquidation band overlapped by the 9 Dec low ($46,830.64,
+  Finnhub and ChartExchange). "Closes $46,795, sweeps $46,831"
+  puts the close at the band edge and lets the wick sweep the
+  traded low, instead of demanding a close exactly on the tick
+  low. The target is about -3.2% from the $48,332 spot
+  (14:27 UTC), inside the +-3.67% implied daily move.
 - Friday catalyst: Fed Governor Cook speaks 19:15 UTC Friday on
-  financial stability, 4h45 before the 00:00 UTC Saturday close,
-  as the Fed quiet period ends. Cook dissented hawkishly in
-  October, so a defense of the 4.6% end-2027 median dot (set at
-  the 9 Dec 25bp hike; November core CPI 2.9% y/y, up from 2.6%)
-  is aligned with her revealed stance. She is the only Friday
-  speaker with a hawkish record: Waller speaks on payments, and
-  the 14:40 UTC slot (Barkin, Goolsbee) has no hawkish marker.
-  The 19:15 timing leaves room for the cascade to run but not
-  for a full bounce into the close.
+  financial stability, 4h45 before the 00:00 UTC Saturday close.
+  "Hawkish Cook" is a stance label from her verified October
+  hawkish dissent (WSJ and Fed statement), not a claim about the
+  speech topic. She is the only Friday speaker with a hawkish
+  record: Waller speaks on payments infrastructure, and the
+  other Friday slots carry no hawkish marker. The timing leaves
+  room for a cascade already under way to run, not for a full
+  bounce into the close.
 - Invalidation: a 1-hour close above $49,123 (the 9 Dec FOMC-hour
   low and neckline, two sources) reclaims the neckline and kills
   the fade; the sentence states the timeframe explicitly.
-- Honest limits: "defends 4.6% dots" is a stance-aligned
-  assertion, not a scheduled topic; a close exactly at $46,831
-  needs selling to exhaust at the low, and the cluster band
-  extends to $46,795. The Deribit weekly expiry (08:00 UTC, max
-  pain $54-55k) pulls weakly upward (about $26M of pin).
+- Honest limits: the $46,795 target sits only $36 under the
+  9 Dec low, a moderate-conviction edge; deeper variants
+  ($45,897) scored higher with the AI jury but failed trader
+  realism. Cook speaks 4h45 before the close, enough to
+  accelerate a running cascade, not to initiate one alone. The
+  Deribit weekly expiry (08:00 UTC, max pain about $55k) pulls
+  weakly upward (about $26M of pin).
