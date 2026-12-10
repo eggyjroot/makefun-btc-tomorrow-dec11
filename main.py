@@ -10,9 +10,9 @@ file, so every run writes identical bytes.
 from pathlib import Path
 
 ENTRY = (
-    "BTC closes tomorrow $47,420: $51,100 spike failed, Dec 9 ETF "
-    "flow stalled at -$10.4M, 2.9% core CPI keeps 4.6% dots priced; "
-    "Dec 8's $47,328 close catches it."
+    "BTC closes Fri at $47,178, 38.2% retrace $40,833-$51,100: "
+    "67.4% longs feed $47,733 magnet to $47,116, Waller holds "
+    "4.6% dots 19:00 UTC; dead above $49,123."
 )
 
 GATE_MIN = 1
