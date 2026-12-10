@@ -1,42 +1,56 @@
-# Method — BTC Tomorrow (11 Dec 2026 close call, outperform-3 build)
+# Method — BTC Tomorrow (11 Dec 2026 close call, outperform-4 build)
 
-Outperform-3 round, 10 Dec 2026 night. This build replaces the
-outperform-2 call ($46,795 close, ETF absorption + 67.7% longs
-cascade + Cook). The lesson that forced the rebuild: in the SOL
-Tomorrow final the same day, the named-flow family (expiry pin,
-fund outflow, unlock) beat our squeeze family, which finished
-#1,149. Outperform-2 was still a squeeze-family call. This build
-is a named-flow call: every leg names an actor, a figure and a
-Friday clock time. Every number below was checked against two
-independent dated sources on 10 Dec 2026.
+Outperform-4 round, 10 Dec 2026 night. This build replaces the
+outperform-3 call (same $46,350 close, wick $45,893). The close
+survived; the machinery did not. Fresh two-source research at
+16:15 UTC found three of outperform-3's engines wrong or stale:
+the post-expiry hedge flow runs the other way, the liquidation
+cluster is $209M not $31M, and the basis unwind already happened.
+Every number below was checked against dated sources on
+10 Dec 2026 (full tape: TAPE-UNGGULI4-20261210.md).
 
-- Friday 08:00 UTC expiry ends the put hedge: $1.75B of Deribit
-  BTC options (35,828 BTC) expire at 08:00 UTC Friday; 59% of
-  puts (9,912 BTC) carry strikes at or above $50,000 and are
-  already in the money, and the largest put strike is $50,000.
-  Max pain is $55,000 but settling there instead of $49,000
-  saves sellers only about $26M, too little to pin price. When
-  the puts expire, spot-plus-put holders lose their protection
-  and shed spot into a thin Friday book.
-- Basis unwind: the nearest-contract futures premium is 2.14%
-  annualised (9 Dec) against a 4.43% 3-month T-bill and a
-  4.00-4.25% policy rate, so the cash-and-carry trade (long
-  spot ETF, short CME) earns negative carry and unwinds by
-  selling spot. Leveraged funds have cut net CME shorts 89-96%
-  from their peaks and CME open interest is the lowest since
-  October 2023.
-- Path: spot was $47,276 at 16:03 UTC with a session low of
-  $47,182, already through the old $47,505 trigger. The sweep
-  of the 9 Dec low ($46,831) runs into the long-liquidation
-  cluster at $45,651-$45,893 (about $31M across two maps),
-  wicking to $45,893.
-- The floor: whales withdrew a net 12,100 BTC from exchanges
-  on 9 Dec (about $200M left FalconX and Binance custody in
-  the Asian session), so the wick meets a real bid and the
-  close recovers to $46,350, -1.96% from spot.
-- Cook 19:15 UTC: Fed Governor Cook, a verified October
-  hawkish dissenter, speaks on financial stability 4h45 before
-  the close; she caps the bounce rather than starting the move.
-  No tier-1 US data prints Friday.
-- Stop: no 1-hour close above $49,123 since 01:00 UTC on
-  10 Dec; a 1-hour close above it kills the call.
+- Expiry and gamma, in the right order: $3.07B of BTC options
+  expire Friday 08:00 UTC across venues (Deribit $1.75B alone).
+  Dealer gamma is negative (three sources, -$24M to -$62M per
+  1% move), so before expiry hedging leans with the move and
+  the 07:30-08:00 UTC settlement window amplifies a dip.
+  After expiry, dealers buy back the short hedges behind
+  in-the-money puts (at least 59% of puts), which is buying
+  pressure. Outperform-3's "ends put hedge" implied the
+  opposite flow.
+- The flush and the floor: the long-liquidation cluster at
+  $45,894 holds $208.9M (PumpGlass, five venues; Godric
+  measures about $180M in the $45,588-46,071 band). A cluster
+  is fuel, not a floor: touching it triggers forced selling
+  toward the posted bid wall at $45,438 ($58.7M aggregate,
+  PumpGlass; Binance shows $27.8M at $46,000, Airrates), with
+  the $45,000 put wall behind it. The wick target is the
+  wall, $45,438, not the trigger. This replaces the inferred
+  "12.1k floor": whale exchange outflows continued (7,121 BTC
+  in 24h to 05:18 UTC) yet price still fell 6.45% Thursday,
+  so the flow is accumulation, not a price floor.
+- The bounce and the cap: hedge buy-back after 08:00 UTC
+  plus $759M of bids within 3% lift price off the wall, then
+  Friday's Fed speakers cap it: Goolsbee and Barkin at 14:40
+  UTC (hawkish November records) and Cook at 19:15 UTC, an
+  October hawkish dissenter speaking on financial stability.
+  DXY at 105.29, the 10-year at 4.977% and 73% January-hike
+  odds fade the bounce into a $46,350 close (+2.0% off the
+  wick). No hard US data lands Friday; the federal funding
+  deadline at 23:59 ET adds late risk-off headline risk.
+- Basis demoted: the premium is 1.6-2.8% against a 4.38%
+  T-bill, but the unwind already ran (leveraged funds cut
+  net CME shorts 79-89% from peak; basis flat for three
+  days), so it is a background condition, not a Friday
+  trigger, and it left the entry text.
+- Stop: a 1-hour close above $49,123 on candles starting at
+  or after Thursday 01:00 UTC kills the call (highest such
+  close so far $48,930). The stop sits just above the
+  options expected-move ceiling of $49,071. The 10 Dec ETF
+  print lands after 21:00 UTC and must be checked at
+  execution: an inflow above $400M weakens the carry
+  backdrop and must be reported before any submit.
+
+Blind duels: outperform-4 beat outperform-3 in both juries
+(main duel, two orders: AI +6.5, trader +11.5; micro duel:
+AI +6, trader +10). Details: DUEL-UNGGULI4-20261210.md.
