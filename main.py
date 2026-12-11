@@ -4,15 +4,15 @@
 Writes a single sentence (at most 160 characters) to /output/entry.txt:
 an exact closing price for tomorrow plus the catalyst that gets it
 there. The call was built from public market data checked on
-10 Dec 2026 (see METHOD.md). Deterministic: the text is fixed in this
+11 Dec 2026 (see METHOD.md). Deterministic: the text is fixed in this
 file, so every run writes identical bytes.
 """
 from pathlib import Path
 
 ENTRY = (
-    "BTC closes Fri $46,350, wicks $45,438: $3.07B 08:00 expiry, "
-    "gamma flushes $209M longs; $58.7M wall catches, buy-back "
-    "bounces, Cook 19:15 caps; dead >$49,123 1H."
+    "BTC closes Sat $48,580: the Senate funding deal averts the "
+    "05:00 UTC shutdown, and $48,750 max pain pulls the thin "
+    "weekend book up."
 )
 
 GATE_MIN = 1

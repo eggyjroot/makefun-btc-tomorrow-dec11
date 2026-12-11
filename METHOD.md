@@ -54,3 +54,46 @@ Every number below was checked against dated sources on
 Blind duels: outperform-4 beat outperform-3 in both juries
 (main duel, two orders: AI +6.5, trader +11.5; micro duel:
 AI +6, trader +10). Details: DUEL-UNGGULI4-20261210.md.
+
+# Remedial R2 — Saturday 12 Dec 2026 close call (11 Dec 2026)
+
+R1 (outperform-4 above) judged #2,212/2,812, 420.909 (42.09%).
+Diagnosis: the call lost on form, not tape — a chain of 4-5
+mechanisms instead of the brief's single catalyst, and an
+in-text stop clause the judge reads as a hedge. R2 rebuilds
+to the brief literally: one scheduled catalyst, one level,
+no hedge in the text; stops move to execution gates.
+
+- Catalyst: the US federal funding deadline ends Friday
+  23:59 ET = Saturday 05:00 UTC. The House passed the funding
+  bill 344-74 on Wednesday (funded to 19 Mar 2027); the
+  Senate votes Friday. Shutdown odds fell to 7-9.9%
+  (Polymarket/Kalshi, Thursday), so the deal passing is the
+  ~90% base case and the vote result is known before the
+  R2 submit buffer.
+- Level: Saturday 08:00 UTC options expiry ($264.8M
+  multi-venue) carries max pain $48,750 (Deribit alone
+  $49,500). Friday's $3.12B expiry with spot far below its
+  $54,000 max pain leaves in-the-money puts whose hedge
+  buy-back is buying pressure carried into Saturday. The
+  Saturday book is thin (no ETF creation, no US data), so
+  the pin pull toward $48,750 is stronger. Close call:
+  $48,750 x 0.9965 weekend fade = $48,580 (+3.69% from the
+  $46,852 spot at build time, +0.92 sigma).
+- Floor: $762M of bids within 3% and a $102M wall at
+  $46,239 under spot; Fear & Greed 5 (Extreme Fear) marks
+  seller exhaustion. The $45,894 long-liquidation cluster
+  ($235M) is the flush trigger below.
+- Execution gates (checked before submit, not in the text):
+  do not submit if the Senate fails to pass the House bill
+  intact before Friday 23:20 UTC; if any 1-hour BTC close
+  falls below $45,894 (flush regime); if any 1-hour close
+  exceeds $49,500 (pin already passed); or if the final
+  Thursday 10 Dec ETF print shows an outflow above $300M
+  (report first). Thesis invalidation after submit: a
+  Saturday 1-hour close below $46,239.
+
+Blind duels: the R2 pick beat the R1 entry in both juries
+(AI +11/25, trader +6/35) and won its 8-candidate
+tournament on the brief's criterion order. Details:
+REPORT-REMEDIAL-R2-20261211.md in the work folder.
